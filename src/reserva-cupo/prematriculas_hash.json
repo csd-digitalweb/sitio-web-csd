@@ -170,6 +170,96 @@
     "estado": "Confirma Sigue",
     "promovido": 0
   },
+  "e6d4a1bdd547189b2744d0e923a52104b5ea26b14519f0d039eddeea19bce6bb": {
+    "nombre": "Sandoval Mayorga Alisson Mariany",
+    "doc": "1102550606",
+    "grado": "PRIMERO",
+    "grado_siguiente": "SEGUNDO",
+    "pin": "312-1D183D91",
+    "estado": "Sin Confirmar",
+    "promovido": 0
+  },
+  "3f309e1c90fac09329176bfab2ef2f45416a27e264ab2e3340e0b149c91d5142": {
+    "nombre": "Varela Quintero Simon",
+    "doc": "1062914569",
+    "grado": "PRIMERO",
+    "grado_siguiente": "SEGUNDO",
+    "pin": "312-9FDAD2C2",
+    "estado": "Sin Confirmar",
+    "promovido": 0
+  },
+  "bb15ec99da2f468b0375b0b431a75426e5738cf9d3f774411dd79e5c0aed5bbb": {
+    "nombre": "Arenas Vanegas Iam Ilay",
+    "doc": "1098829170",
+    "grado": "PRIMERO",
+    "grado_siguiente": "SEGUNDO",
+    "pin": "312-E0DBD7CF",
+    "estado": "Sin Confirmar",
+    "promovido": 0
+  },
+  "38aa3ae0dba82df17078a442c7b122bc4bbf544af4f5ecfa20939d97e2da6203": {
+    "nombre": "Leon Garcia Jacobo",
+    "doc": "1097146557",
+    "grado": "PRIMERO",
+    "grado_siguiente": "SEGUNDO",
+    "pin": "312-FE76B3ED",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "8bdb02829b544c055529fa653245507f2e520746b6b5e6ec059e5e598a465093": {
+    "nombre": "Logreira Melendez Jimmy Andres",
+    "doc": "1095584045",
+    "grado": "PRIMERO",
+    "grado_siguiente": "SEGUNDO",
+    "pin": "312-108C1C54",
+    "estado": "Sin Confirmar",
+    "promovido": 0
+  },
+  "7443226ecea04d1274cc6ff37b42e65fa4f4cf885f272cba27009c487b60e1df": {
+    "nombre": "Martinez Caballero Michell Sofia",
+    "doc": "1095845031",
+    "grado": "PRIMERO",
+    "grado_siguiente": "SEGUNDO",
+    "pin": "312-70EF4554",
+    "estado": "Sin Confirmar",
+    "promovido": 0
+  },
+  "5f2d4395a95d31656aaeb6eb12be231f2dd835a796e45d48a9f8da98ace8dbb9": {
+    "nombre": "Reina Carrillo Ian Alexander",
+    "doc": "1142726127",
+    "grado": "PRIMERO",
+    "grado_siguiente": "SEGUNDO",
+    "pin": "312-88C9572A",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "b57732da29b19bbafb3e5fd7bd126652ff05fc43e3bf1834dfc73fa189c0b46f": {
+    "nombre": "Rincon Pulido Maria Alejandra Daenerys",
+    "doc": "1142726053",
+    "grado": "PRIMERO",
+    "grado_siguiente": "SEGUNDO",
+    "pin": "312-B73097BB",
+    "estado": "Sin Confirmar",
+    "promovido": 0
+  },
+  "b18a932f81f28f7a06d3e2664d5fbcdcf4fb420f2a4e81d970c5ed9a476edd8c": {
+    "nombre": "Rodriguez Delgado Sara Stefanny",
+    "doc": "1142726225",
+    "grado": "PRIMERO",
+    "grado_siguiente": "SEGUNDO",
+    "pin": "312-822E633F",
+    "estado": "Sin Confirmar",
+    "promovido": 0
+  },
+  "ad62076622eb9d9ea7db96265665ce383f2df1096684b180dc5a22f1913c575b": {
+    "nombre": "Rojas Jacome Liam Felipe",
+    "doc": "1097510770",
+    "grado": "PRIMERO",
+    "grado_siguiente": "SEGUNDO",
+    "pin": "312-54EFB3DE",
+    "estado": "Sin Confirmar",
+    "promovido": 0
+  },
   "1c57cb52941a10faa4c8887ac57f49f60e87e4a86534b1df5cd45dfc1111d58e": {
     "nombre": "Perez Garay Sara Valentina",
     "doc": "1096544062",
