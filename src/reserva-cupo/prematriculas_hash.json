@@ -2105,6 +2105,15 @@
     "estado": "Sin Confirmar",
     "promovido": 0
   },
+  "e73a333d5cab84008398cf0c2008beca16cf2f7917ae20a79eb384174a596de9": {
+    "nombre": "",
+    "doc": "1096703954",
+    "grado": "SIN ASIGNAR",
+    "grado_siguiente": "SIN ASIGNAR",
+    "pin": "312-B798CCDB",
+    "estado": "Sin Confirmar",
+    "promovido": 0
+  },
   "cf5def87e29ddfefb64b9a17f4a5701d91c2254900e8ca9d9b5d1c97f42e910b": {
     "nombre": "",
     "doc": "1097129825",
