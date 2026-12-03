@@ -2348,15 +2348,6 @@
     "estado": "Confirma Sigue",
     "promovido": 0
   },
-  "105de2b82629a2f75c9607bc59d2b7c34e778ff5fa6b794d4384db5fd06edff5": {
-    "nombre": "Llanos Herrera Michell Alejandra",
-    "doc": "1095848193",
-    "grado": "SIN ASIGNAR",
-    "grado_siguiente": "SIN ASIGNAR",
-    "pin": "312-1A1D9B79",
-    "estado": "Confirma Sigue",
-    "promovido": 0
-  },
   "e73a333d5cab84008398cf0c2008beca16cf2f7917ae20a79eb384174a596de9": {
     "nombre": "Mosquera Galeano Maria Fernanda",
     "doc": "1096703954",
@@ -2381,6 +2372,15 @@
     "grado": "SIN ASIGNAR",
     "grado_siguiente": "SIN ASIGNAR",
     "pin": "312-15027508",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "105de2b82629a2f75c9607bc59d2b7c34e778ff5fa6b794d4384db5fd06edff5": {
+    "nombre": "Quiñonez Herrera Yecid Oswaldo",
+    "doc": "1095848193",
+    "grado": "SIN ASIGNAR",
+    "grado_siguiente": "SIN ASIGNAR",
+    "pin": "312-1A1D9B79",
     "estado": "Confirma Sigue",
     "promovido": 0
   },
