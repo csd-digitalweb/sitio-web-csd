@@ -2462,8 +2462,8 @@
   "ee87270a2a25b981ba6dbda52b4683e77ddb4f2b99fdcd901bc33c9955e36a98": {
     "doc": "1221465625",
     "nombre": "Guevara Espinoza Jose Daniel",
-    "grado_2027": "SIN ASIGNAR",
-    "salon": "SIN ASIGNAR",
+    "grado_2027": "CUARTO",
+    "salon": "TERCERO",
     "acudiente": "Acudiente Registrado",
     "doc_acudiente": "",
     "celular": "",
@@ -2671,6 +2671,16 @@
   },
   "16d7560f5cc7e2c0305f2616a32ed9c213f2d10ffd2fb92849cd99c2882ef329": {
     "doc": "1098077468",
+    "nombre": "",
+    "grado_2027": "SIN ASIGNAR",
+    "salon": "SIN ASIGNAR",
+    "acudiente": "Acudiente Registrado",
+    "doc_acudiente": "",
+    "celular": "",
+    "estado_pago": "PENDIENTE"
+  },
+  "b4c6c94f54ca2d1dee13de765947a7df8507069442947cb3b8899b84ac300e43": {
+    "doc": "1097216110",
     "nombre": "",
     "grado_2027": "SIN ASIGNAR",
     "salon": "SIN ASIGNAR",
