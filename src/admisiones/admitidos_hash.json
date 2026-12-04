@@ -2342,8 +2342,8 @@
   "f27ac98fcfcf640dcfe2f3939462a42932b816b492cdf27f3c2e70733785cb56": {
     "doc": "1097145381",
     "nombre": "Niño Barajas Juan Martin",
-    "grado_2027": "SIN ASIGNAR",
-    "salon": "SIN ASIGNAR",
+    "grado_2027": "SEGUNDO",
+    "salon": "PRIMERO",
     "acudiente": "Acudiente Registrado",
     "doc_acudiente": "",
     "celular": "",
@@ -2662,6 +2662,16 @@
   "874b9024b840019d43f980f519b511f30925b4e42a03f17b39f576d9038a00bb": {
     "doc": "1095833963",
     "nombre": "Gomez Castillo Maria Paula",
+    "grado_2027": "SIN ASIGNAR",
+    "salon": "SIN ASIGNAR",
+    "acudiente": "Acudiente Registrado",
+    "doc_acudiente": "",
+    "celular": "",
+    "estado_pago": "PENDIENTE"
+  },
+  "16d7560f5cc7e2c0305f2616a32ed9c213f2d10ffd2fb92849cd99c2882ef329": {
+    "doc": "1098077468",
+    "nombre": "",
     "grado_2027": "SIN ASIGNAR",
     "salon": "SIN ASIGNAR",
     "acudiente": "Acudiente Registrado",
