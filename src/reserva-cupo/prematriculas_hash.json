@@ -53,6 +53,15 @@
     "estado": "Confirma Sigue",
     "promovido": 0
   },
+  "a0f3adc331780c951c314068b2bcc5e775e916e77401cb797bd8edd57d3af8c9": {
+    "nombre": "Romero Vilera Jame Gabriel",
+    "doc": "1095962261",
+    "grado": "JARDIN",
+    "grado_siguiente": "TRANSICION",
+    "pin": "312-E3275C1D",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
   "fca2da6defd0229ab23f2978b2fa957264bfeb1b7a75c50f1969bc27da1002a4": {
     "nombre": "Sanchez Caceres Christopher Johao",
     "doc": "1142727051",
@@ -2390,15 +2399,6 @@
     "grado": "SIN ASIGNAR",
     "grado_siguiente": "SIN ASIGNAR",
     "pin": "312-1A1D9B79",
-    "estado": "Confirma Sigue",
-    "promovido": 0
-  },
-  "a0f3adc331780c951c314068b2bcc5e775e916e77401cb797bd8edd57d3af8c9": {
-    "nombre": "Romero Vilera Jame Gabriel",
-    "doc": "1095962261",
-    "grado": "SIN ASIGNAR",
-    "grado_siguiente": "SIN ASIGNAR",
-    "pin": "312-E3275C1D",
     "estado": "Confirma Sigue",
     "promovido": 0
   },
