@@ -1124,6 +1124,15 @@
     "estado": "Confirma Sigue",
     "promovido": 0
   },
+  "f324fa67670bf70e0c2709328a8134d552c72ab18acd88126eebb027bcf48e2d": {
+    "nombre": "Arenas Vanegas Linsay Valeria",
+    "doc": "1185915488",
+    "grado": "SEXTO",
+    "grado_siguiente": "SEPTIMO",
+    "pin": "312-1136D8EF",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
   "c3a165c190442cc7589d4f156c2a60554fe8e17899e17f55b72fad30b44eadfa": {
     "nombre": "Moreno Dueñaz Santiago",
     "doc": "1095583193",
@@ -2301,15 +2310,6 @@
     "grado_siguiente": "SIN ASIGNAR",
     "pin": "312-B5E948CB",
     "estado": "Sin Confirmar",
-    "promovido": 0
-  },
-  "f324fa67670bf70e0c2709328a8134d552c72ab18acd88126eebb027bcf48e2d": {
-    "nombre": "Arenas Vanegas Linsay Valeria",
-    "doc": "1185915488",
-    "grado": "SIN ASIGNAR",
-    "grado_siguiente": "SIN ASIGNAR",
-    "pin": "312-1136D8EF",
-    "estado": "Confirma Sigue",
     "promovido": 0
   },
   "a3e7f8be2643eafa65dab46a4a2068dba89c5da7f479cc00295a09e6d3cb3a0b": {
