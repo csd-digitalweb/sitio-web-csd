@@ -17,6 +17,15 @@
     "estado": "Confirma Sigue",
     "promovido": 0
   },
+  "105de2b82629a2f75c9607bc59d2b7c34e778ff5fa6b794d4384db5fd06edff5": {
+    "nombre": "Quiñonez Herrera Yecid Oswaldo",
+    "doc": "1095848193",
+    "grado": "PREJARDIN",
+    "grado_siguiente": "JARDIN",
+    "pin": "312-1A1D9B79",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
   "63780febd0cef276f35de2d9fc3147794fcec9133a716c4ca166b9680b9767a0": {
     "nombre": "Beltran Castro Thiago Mateo",
     "doc": "1102645772",
@@ -2408,15 +2417,6 @@
     "grado": "SIN ASIGNAR",
     "grado_siguiente": "SIN ASIGNAR",
     "pin": "312-B798CCDB",
-    "estado": "Confirma Sigue",
-    "promovido": 0
-  },
-  "105de2b82629a2f75c9607bc59d2b7c34e778ff5fa6b794d4384db5fd06edff5": {
-    "nombre": "Quiñonez Herrera Yecid Oswaldo",
-    "doc": "1095848193",
-    "grado": "SIN ASIGNAR",
-    "grado_siguiente": "SIN ASIGNAR",
-    "pin": "312-1A1D9B79",
     "estado": "Confirma Sigue",
     "promovido": 0
   },
