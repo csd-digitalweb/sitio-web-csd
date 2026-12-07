@@ -2688,5 +2688,15 @@
     "doc_acudiente": "",
     "celular": "",
     "estado_pago": "PENDIENTE"
+  },
+  "7cf8a9a9110283f8f6530fb5bc64d5f22d8612a0ba8201c3336c3ca8c46a40b8": {
+    "doc": "1185715488",
+    "nombre": "Arenas Vanegas Linsay Valeria",
+    "grado_2027": "SEPTIMO",
+    "salon": "SEXTO",
+    "acudiente": "Acudiente Registrado",
+    "doc_acudiente": "",
+    "celular": "",
+    "estado_pago": "PENDIENTE"
   }
 }
