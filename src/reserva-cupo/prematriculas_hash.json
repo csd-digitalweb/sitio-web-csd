@@ -1196,6 +1196,15 @@
     "estado": "Confirma Sigue",
     "promovido": 0
   },
+  "e73a333d5cab84008398cf0c2008beca16cf2f7917ae20a79eb384174a596de9": {
+    "nombre": "Mosquera Galeano Maria Fernanda",
+    "doc": "1096703954",
+    "grado": "SEXTO",
+    "grado_siguiente": "SEPTIMO",
+    "pin": "312-B798CCDB",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
   "bcb475a18b339b8349edf5e2a73c1d50e18a383c86f93629524c6e5bdf974dd9": {
     "nombre": "Arciniegas Carreño Angel Samuel",
     "doc": "1095828203",
@@ -2408,15 +2417,6 @@
     "grado": "SIN ASIGNAR",
     "grado_siguiente": "SIN ASIGNAR",
     "pin": "312-EE2BE858",
-    "estado": "Confirma Sigue",
-    "promovido": 0
-  },
-  "e73a333d5cab84008398cf0c2008beca16cf2f7917ae20a79eb384174a596de9": {
-    "nombre": "Mosquera Galeano Maria Fernanda",
-    "doc": "1096703954",
-    "grado": "SIN ASIGNAR",
-    "grado_siguiente": "SIN ASIGNAR",
-    "pin": "312-B798CCDB",
     "estado": "Confirma Sigue",
     "promovido": 0
   },
