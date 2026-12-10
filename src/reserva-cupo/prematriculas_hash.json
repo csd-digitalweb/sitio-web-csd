@@ -314,6 +314,114 @@
     "estado": "Confirma Sigue",
     "promovido": 0
   },
+  "1c57cb52941a10faa4c8887ac57f49f60e87e4a86534b1df5cd45dfc1111d58e": {
+    "nombre": "Perez Garay Sara Valentina",
+    "doc": "1096544062",
+    "grado": "SEGUNDO",
+    "grado_siguiente": "TERCERO",
+    "pin": "312-B22D8E7A",
+    "estado": "Sin Confirmar",
+    "promovido": 0
+  },
+  "9119de9f53257e3aec842ac58e513035d390e14c7c44c11562a41e03b65d4b90": {
+    "nombre": "Archila Cruz Juan Pablo",
+    "doc": "1234341573",
+    "grado": "SEGUNDO",
+    "grado_siguiente": "TERCERO",
+    "pin": "312-8FFFBA45",
+    "estado": "Sin Confirmar",
+    "promovido": 0
+  },
+  "bffcfa37dd5140467c7a1e37d42c62adb5f487c1cf5c2a7217ee769336b8ea48": {
+    "nombre": "Cano Monoga Leandro Jose",
+    "doc": "1239088313",
+    "grado": "SEGUNDO",
+    "grado_siguiente": "TERCERO",
+    "pin": "312-2BAED2A3",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "28bbf0a995aa38ce15ce7e2b3126d530de0c1f26f1378a64cea8443eef223718": {
+    "nombre": "Diaz Estrada Dilmar Daniel",
+    "doc": "1095959928",
+    "grado": "SEGUNDO",
+    "grado_siguiente": "TERCERO",
+    "pin": "312-3B5438A6",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "763b500f9fc512503de594ac273a01253fc524dce0cf0211b8cfd7e4b5a06690": {
+    "nombre": "Duran Delgado Ashley Alexandra",
+    "doc": "1234341639",
+    "grado": "SEGUNDO",
+    "grado_siguiente": "TERCERO",
+    "pin": "312-533FC86F",
+    "estado": "Sin Confirmar",
+    "promovido": 0
+  },
+  "3dfa292de51ba1cdb50b90f888511fd7db634f786ee5223b0cb074298ed76080": {
+    "nombre": "Mendivelso Betancour Thomas Emiliano",
+    "doc": "1099429741",
+    "grado": "SEGUNDO",
+    "grado_siguiente": "TERCERO",
+    "pin": "312-D529B5B7",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "5b325bd206bd87991446bfef10b284477277f31aa04c9612a98a8fd7df839518": {
+    "nombre": "Micolta Lozada Melanny Juliana",
+    "doc": "1097510415",
+    "grado": "SEGUNDO",
+    "grado_siguiente": "TERCERO",
+    "pin": "312-75445716",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "ea81bccb6254ff31928926b411c3c908d98b60f400ee62fa8ae8b5688151342f": {
+    "nombre": "Niño Fontecha Noah Geronimo",
+    "doc": "1234341806",
+    "grado": "SEGUNDO",
+    "grado_siguiente": "TERCERO",
+    "pin": "312-76308DFB",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "9c7f8a3a8dcef1ff71d9652d45635d579fe1d0080af422a46a36494607b697ae": {
+    "nombre": "Pernia Barrera Edwar Adrian",
+    "doc": "1095845293",
+    "grado": "SEGUNDO",
+    "grado_siguiente": "TERCERO",
+    "pin": "312-086F6D3C",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "8c1a9a3d56165ba3470a924952139f340d45597870970ea7035f40886b055f2f": {
+    "nombre": "Ramirez Guerrero Isabella",
+    "doc": "1098829426",
+    "grado": "SEGUNDO",
+    "grado_siguiente": "TERCERO",
+    "pin": "312-0B1A0F59",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "dde992b3d04782862177d353c614d604568b1ef5483a9fc55bd7f47a20760857": {
+    "nombre": "Rincon Estrada Thomas Alejandro",
+    "doc": "1142723976",
+    "grado": "SEGUNDO",
+    "grado_siguiente": "TERCERO",
+    "pin": "312-8C08BCF4",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "d783771ce55f4eb27d734999f3b4d816070418658727e2ca8727273b8f86dadb": {
+    "nombre": "Rivera Velasquez Helen Maitte",
+    "doc": "1234341791",
+    "grado": "SEGUNDO",
+    "grado_siguiente": "TERCERO",
+    "pin": "312-7223A7D8",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
   "44aa056a5afef670a29e33aaf783a886d90ec6aa786f95e17cd22cae03e2ef40": {
     "nombre": "Ruiz Rodriguez Salome",
     "doc": "1025674685",
