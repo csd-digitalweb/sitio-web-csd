@@ -2267,6 +2267,15 @@
     "estado": "Sin Confirmar",
     "promovido": 0
   },
+  "b2f95bcafc43b9d4fa8cadabafb559332372681b64d8bf66b134d013f59462c0": {
+    "nombre": "",
+    "doc": "1095834247",
+    "grado": "SIN ASIGNAR",
+    "grado_siguiente": "SIN ASIGNAR",
+    "pin": "312-FA824626",
+    "estado": "Sin Confirmar",
+    "promovido": 0
+  },
   "16d7560f5cc7e2c0305f2616a32ed9c213f2d10ffd2fb92849cd99c2882ef329": {
     "nombre": "",
     "doc": "1098077468",
