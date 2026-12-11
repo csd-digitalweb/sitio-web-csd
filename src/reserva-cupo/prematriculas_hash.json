@@ -2258,21 +2258,12 @@
     "estado": "Sin Confirmar",
     "promovido": 0
   },
-  "12cf30061332616e81d6e769ea590440a68d83cb29ac92dc0ba6dc2c35678f98": {
+  "996bdd9a07464d4e50ab52f829b4c9cadd520a42c63fe697a9e3b9a44ac10f6a": {
     "nombre": "",
-    "doc": "7790973",
+    "doc": "63527535",
     "grado": "SIN ASIGNAR",
     "grado_siguiente": "SIN ASIGNAR",
-    "pin": "312-AC0660C4",
-    "estado": "Sin Confirmar",
-    "promovido": 0
-  },
-  "b2f95bcafc43b9d4fa8cadabafb559332372681b64d8bf66b134d013f59462c0": {
-    "nombre": "",
-    "doc": "1095834247",
-    "grado": "SIN ASIGNAR",
-    "grado_siguiente": "SIN ASIGNAR",
-    "pin": "312-FA824626",
+    "pin": "312-B5E948CB",
     "estado": "Sin Confirmar",
     "promovido": 0
   },
@@ -2291,15 +2282,6 @@
     "grado": "SIN ASIGNAR",
     "grado_siguiente": "SIN ASIGNAR",
     "pin": "312-54722350",
-    "estado": "Sin Confirmar",
-    "promovido": 0
-  },
-  "63a6bdf2f76fcaeabf387e10091e4a574089a3e9d34337c74248afb286516eb3": {
-    "nombre": "",
-    "doc": "1097923625",
-    "grado": "SIN ASIGNAR",
-    "grado_siguiente": "SIN ASIGNAR",
-    "pin": "312-DC922497",
     "estado": "Sin Confirmar",
     "promovido": 0
   },
@@ -2330,6 +2312,15 @@
     "estado": "Sin Confirmar",
     "promovido": 0
   },
+  "12cf30061332616e81d6e769ea590440a68d83cb29ac92dc0ba6dc2c35678f98": {
+    "nombre": "",
+    "doc": "7790973",
+    "grado": "SIN ASIGNAR",
+    "grado_siguiente": "SIN ASIGNAR",
+    "pin": "312-AC0660C4",
+    "estado": "Sin Confirmar",
+    "promovido": 0
+  },
   "88903207ad2ae7fa99ce0f1cf722c5cc8cc155c63b5bfd8f71a762225cfd9cb2": {
     "nombre": "",
     "doc": "1234341981",
@@ -2348,15 +2339,6 @@
     "estado": "Sin Confirmar",
     "promovido": 0
   },
-  "996bdd9a07464d4e50ab52f829b4c9cadd520a42c63fe697a9e3b9a44ac10f6a": {
-    "nombre": "",
-    "doc": "63527535",
-    "grado": "SIN ASIGNAR",
-    "grado_siguiente": "SIN ASIGNAR",
-    "pin": "312-B5E948CB",
-    "estado": "Sin Confirmar",
-    "promovido": 0
-  },
   "a3e7f8be2643eafa65dab46a4a2068dba89c5da7f479cc00295a09e6d3cb3a0b": {
     "nombre": "Garavito Gomez Eric Samuel",
     "doc": "1097918121",
@@ -2372,6 +2354,15 @@
     "grado": "SIN ASIGNAR",
     "grado_siguiente": "SIN ASIGNAR",
     "pin": "312-BCA2D33F",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "63a6bdf2f76fcaeabf387e10091e4a574089a3e9d34337c74248afb286516eb3": {
+    "nombre": "Mosquera Valderrama Thiago Nicolas",
+    "doc": "1097923625",
+    "grado": "SIN ASIGNAR",
+    "grado_siguiente": "SIN ASIGNAR",
+    "pin": "312-DC922497",
     "estado": "Confirma Sigue",
     "promovido": 0
   },
@@ -2426,6 +2417,15 @@
     "grado": "SIN ASIGNAR",
     "grado_siguiente": "SIN ASIGNAR",
     "pin": "312-EE2BE858",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "b2f95bcafc43b9d4fa8cadabafb559332372681b64d8bf66b134d013f59462c0": {
+    "nombre": "Villamizar Monsalve Kelvin Santiago",
+    "doc": "1095834247",
+    "grado": "SIN ASIGNAR",
+    "grado_siguiente": "SIN ASIGNAR",
+    "pin": "312-FA824626",
     "estado": "Confirma Sigue",
     "promovido": 0
   },

@@ -2662,3 +2662,712 @@ Estado de publicación: ¡Publicado en vivo exitosamente! La página web csd.edu
 [2026-12-07 18:01:47] Iniciando verificación con EduColombia...
 🔐 [1/3] Iniciando sesión en EduColombia...
 ❌ Error conectando a EduColombia: <urlopen error [Errno 11001] getaddrinfo failed>
+[2026-12-11 03:47:15] Demonio de sincronización en vivo CSD iniciado (frecuencia: cada 3 minutos)...
+
+[2026-12-11 03:47:15] Iniciando verificación con EduColombia...
+🔐 [1/3] Iniciando sesión en EduColombia...
+✅ Sesión iniciada con éxito.
+📥 [2/3] Extrayendo prematrículas de los salones...
+  • PREJARDIN   : 3 estudiantes
+  • JARDIN      : 8 estudiantes
+  • TRANSICION  : 13 estudiantes
+  • PRIMERO     : 11 estudiantes
+  • SEGUNDO     : 12 estudiantes
+  • TERCERO     : 18 estudiantes
+  • CUARTO      : 11 estudiantes
+  • QUINTO      : 25 estudiantes
+  • SEXTO       : 33 estudiantes
+  • SEPTIMO     : 31 estudiantes
+  • OCTAVO      : 26 estudiantes
+  • NOVENO      : 22 estudiantes
+  • DECIMO      : 20 estudiantes
+  • UNDECIMO    : 18 estudiantes
+  • SIN ASIGNAR : 18 estudiantes
+
+📊 Total estudiantes: 269 | Confirmados (Cupo Apartado): 188 | Pendientes: 81
+💾 [3/3] Guardado CSV: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_semillero.csv
+  • Verificación de promoción en EduColombia: 220 registros consultados
+💾 Guardado JSON de Reserva de Cupo: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_hash.json
+💾 Guardado JSON de Admisiones y Asignación de Salón (270 registros): C:\Users\julio\dev\sitio-web-csd\src\admisiones\admitidos_hash.json
+✨ Sincronización completada exitosamente.
+✅ Base de datos al día. No hay cambios pendientes.
+
+[2026-12-11 03:50:52] Iniciando verificación con EduColombia...
+🔐 [1/3] Iniciando sesión en EduColombia...
+✅ Sesión iniciada con éxito.
+📥 [2/3] Extrayendo prematrículas de los salones...
+  • PREJARDIN   : 3 estudiantes
+  • JARDIN      : 8 estudiantes
+  • TRANSICION  : 13 estudiantes
+  • PRIMERO     : 11 estudiantes
+  • SEGUNDO     : 12 estudiantes
+  • TERCERO     : 18 estudiantes
+  • CUARTO      : 11 estudiantes
+  • QUINTO      : 25 estudiantes
+  • SEXTO       : 33 estudiantes
+  • SEPTIMO     : 31 estudiantes
+  • OCTAVO      : 26 estudiantes
+  • NOVENO      : 22 estudiantes
+  • DECIMO      : 20 estudiantes
+  • UNDECIMO    : 18 estudiantes
+  • SIN ASIGNAR : 18 estudiantes
+
+📊 Total estudiantes: 269 | Confirmados (Cupo Apartado): 188 | Pendientes: 81
+💾 [3/3] Guardado CSV: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_semillero.csv
+  • Verificación de promoción en EduColombia: 220 registros consultados
+💾 Guardado JSON de Reserva de Cupo: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_hash.json
+💾 Guardado JSON de Admisiones y Asignación de Salón (270 registros): C:\Users\julio\dev\sitio-web-csd\src\admisiones\admitidos_hash.json
+✨ Sincronización completada exitosamente.
+✅ Base de datos al día. No hay cambios pendientes.
+
+[2026-12-11 04:05:46] Iniciando verificación con EduColombia...
+🔐 [1/3] Iniciando sesión en EduColombia...
+✅ Sesión iniciada con éxito.
+📥 [2/3] Extrayendo prematrículas de los salones...
+  • PREJARDIN   : 3 estudiantes
+  • JARDIN      : 8 estudiantes
+⚠️ Error obteniendo salón TRANSICION: Remote end closed connection without response
+  • PRIMERO     : 11 estudiantes
+  • SEGUNDO     : 12 estudiantes
+  • TERCERO     : 18 estudiantes
+  • CUARTO      : 11 estudiantes
+  • QUINTO      : 25 estudiantes
+  • SEXTO       : 33 estudiantes
+  • SEPTIMO     : 31 estudiantes
+  • OCTAVO      : 26 estudiantes
+  • NOVENO      : 22 estudiantes
+  • DECIMO      : 20 estudiantes
+  • UNDECIMO    : 18 estudiantes
+  • SIN ASIGNAR : 18 estudiantes
+
+📊 Total estudiantes: 256 | Confirmados (Cupo Apartado): 176 | Pendientes: 80
+💾 [3/3] Guardado CSV: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_semillero.csv
+  • Verificación de promoción en EduColombia: 220 registros consultados
+💾 Guardado JSON de Reserva de Cupo: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_hash.json
+💾 Guardado JSON de Admisiones y Asignación de Salón (270 registros): C:\Users\julio\dev\sitio-web-csd\src\admisiones\admitidos_hash.json
+✨ Sincronización completada exitosamente.
+⚡ Nuevos cupos o cambios pendientes por publicar. Publicando a la web en vivo...
+Estado de publicación: ¡Publicado en vivo exitosamente! La página web csd.edu.co se actualizará en unos segundos.
+
+[2026-12-11 05:50:53] Iniciando verificación con EduColombia...
+🔐 [1/3] Iniciando sesión en EduColombia...
+✅ Sesión iniciada con éxito.
+📥 [2/3] Extrayendo prematrículas de los salones...
+  • PREJARDIN   : 3 estudiantes
+  • JARDIN      : 8 estudiantes
+  • TRANSICION  : 13 estudiantes
+  • PRIMERO     : 11 estudiantes
+  • SEGUNDO     : 12 estudiantes
+  • TERCERO     : 18 estudiantes
+  • CUARTO      : 11 estudiantes
+  • QUINTO      : 25 estudiantes
+  • SEXTO       : 33 estudiantes
+  • SEPTIMO     : 31 estudiantes
+  • OCTAVO      : 26 estudiantes
+  • NOVENO      : 22 estudiantes
+  • DECIMO      : 20 estudiantes
+  • UNDECIMO    : 18 estudiantes
+  • SIN ASIGNAR : 18 estudiantes
+
+📊 Total estudiantes: 269 | Confirmados (Cupo Apartado): 188 | Pendientes: 81
+💾 [3/3] Guardado CSV: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_semillero.csv
+  • Verificación de promoción en EduColombia: 220 registros consultados
+💾 Guardado JSON de Reserva de Cupo: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_hash.json
+💾 Guardado JSON de Admisiones y Asignación de Salón (270 registros): C:\Users\julio\dev\sitio-web-csd\src\admisiones\admitidos_hash.json
+✨ Sincronización completada exitosamente.
+✅ Base de datos al día. No hay cambios pendientes.
+
+[2026-12-11 05:54:09] Iniciando verificación con EduColombia...
+🔐 [1/3] Iniciando sesión en EduColombia...
+✅ Sesión iniciada con éxito.
+📥 [2/3] Extrayendo prematrículas de los salones...
+  • PREJARDIN   : 3 estudiantes
+  • JARDIN      : 8 estudiantes
+  • TRANSICION  : 13 estudiantes
+  • PRIMERO     : 11 estudiantes
+  • SEGUNDO     : 12 estudiantes
+  • TERCERO     : 18 estudiantes
+  • CUARTO      : 11 estudiantes
+  • QUINTO      : 25 estudiantes
+  • SEXTO       : 33 estudiantes
+  • SEPTIMO     : 31 estudiantes
+  • OCTAVO      : 26 estudiantes
+  • NOVENO      : 22 estudiantes
+  • DECIMO      : 20 estudiantes
+  • UNDECIMO    : 18 estudiantes
+  • SIN ASIGNAR : 18 estudiantes
+
+📊 Total estudiantes: 269 | Confirmados (Cupo Apartado): 188 | Pendientes: 81
+💾 [3/3] Guardado CSV: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_semillero.csv
+  • Verificación de promoción en EduColombia: 220 registros consultados
+💾 Guardado JSON de Reserva de Cupo: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_hash.json
+💾 Guardado JSON de Admisiones y Asignación de Salón (270 registros): C:\Users\julio\dev\sitio-web-csd\src\admisiones\admitidos_hash.json
+✨ Sincronización completada exitosamente.
+✅ Base de datos al día. No hay cambios pendientes.
+
+[2026-12-11 05:57:23] Iniciando verificación con EduColombia...
+🔐 [1/3] Iniciando sesión en EduColombia...
+✅ Sesión iniciada con éxito.
+📥 [2/3] Extrayendo prematrículas de los salones...
+  • PREJARDIN   : 3 estudiantes
+  • JARDIN      : 8 estudiantes
+  • TRANSICION  : 13 estudiantes
+  • PRIMERO     : 11 estudiantes
+  • SEGUNDO     : 12 estudiantes
+  • TERCERO     : 18 estudiantes
+  • CUARTO      : 11 estudiantes
+  • QUINTO      : 25 estudiantes
+  • SEXTO       : 33 estudiantes
+  • SEPTIMO     : 31 estudiantes
+  • OCTAVO      : 26 estudiantes
+  • NOVENO      : 22 estudiantes
+  • DECIMO      : 20 estudiantes
+  • UNDECIMO    : 18 estudiantes
+  • SIN ASIGNAR : 18 estudiantes
+
+📊 Total estudiantes: 269 | Confirmados (Cupo Apartado): 188 | Pendientes: 81
+💾 [3/3] Guardado CSV: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_semillero.csv
+  • Verificación de promoción en EduColombia: 220 registros consultados
+💾 Guardado JSON de Reserva de Cupo: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_hash.json
+💾 Guardado JSON de Admisiones y Asignación de Salón (270 registros): C:\Users\julio\dev\sitio-web-csd\src\admisiones\admitidos_hash.json
+✨ Sincronización completada exitosamente.
+✅ Base de datos al día. No hay cambios pendientes.
+
+[2026-12-11 08:36:23] Iniciando verificación con EduColombia...
+🔐 [1/3] Iniciando sesión en EduColombia...
+✅ Sesión iniciada con éxito.
+📥 [2/3] Extrayendo prematrículas de los salones...
+  • PREJARDIN   : 3 estudiantes
+  • JARDIN      : 8 estudiantes
+  • TRANSICION  : 13 estudiantes
+  • PRIMERO     : 11 estudiantes
+  • SEGUNDO     : 12 estudiantes
+⚠️ Error obteniendo salón TERCERO: Remote end closed connection without response
+⚠️ Error obteniendo salón CUARTO: <urlopen error [Errno 11001] getaddrinfo failed>
+  • QUINTO      : 25 estudiantes
+  • SEXTO       : 33 estudiantes
+  • SEPTIMO     : 31 estudiantes
+  • OCTAVO      : 26 estudiantes
+  • NOVENO      : 22 estudiantes
+  • DECIMO      : 20 estudiantes
+  • UNDECIMO    : 18 estudiantes
+  • SIN ASIGNAR : 18 estudiantes
+
+📊 Total estudiantes: 240 | Confirmados (Cupo Apartado): 166 | Pendientes: 74
+💾 [3/3] Guardado CSV: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_semillero.csv
+  • Verificación de promoción en EduColombia: 220 registros consultados
+💾 Guardado JSON de Reserva de Cupo: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_hash.json
+💾 Guardado JSON de Admisiones y Asignación de Salón (270 registros): C:\Users\julio\dev\sitio-web-csd\src\admisiones\admitidos_hash.json
+✨ Sincronización completada exitosamente.
+⚡ Nuevos cupos o cambios pendientes por publicar. Publicando a la web en vivo...
+Estado de publicación: ¡Publicado en vivo exitosamente! La página web csd.edu.co se actualizará en unos segundos.
+
+[2026-12-11 08:49:02] Iniciando verificación con EduColombia...
+🔐 [1/3] Iniciando sesión en EduColombia...
+✅ Sesión iniciada con éxito.
+📥 [2/3] Extrayendo prematrículas de los salones...
+  • PREJARDIN   : 3 estudiantes
+  • JARDIN      : 8 estudiantes
+  • TRANSICION  : 13 estudiantes
+  • PRIMERO     : 11 estudiantes
+  • SEGUNDO     : 12 estudiantes
+  • TERCERO     : 18 estudiantes
+  • CUARTO      : 11 estudiantes
+  • QUINTO      : 25 estudiantes
+  • SEXTO       : 33 estudiantes
+  • SEPTIMO     : 31 estudiantes
+  • OCTAVO      : 26 estudiantes
+  • NOVENO      : 22 estudiantes
+  • DECIMO      : 20 estudiantes
+  • UNDECIMO    : 18 estudiantes
+  • SIN ASIGNAR : 18 estudiantes
+
+📊 Total estudiantes: 269 | Confirmados (Cupo Apartado): 188 | Pendientes: 81
+💾 [3/3] Guardado CSV: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_semillero.csv
+  • Verificación de promoción en EduColombia: 220 registros consultados
+💾 Guardado JSON de Reserva de Cupo: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_hash.json
+💾 Guardado JSON de Admisiones y Asignación de Salón (270 registros): C:\Users\julio\dev\sitio-web-csd\src\admisiones\admitidos_hash.json
+✨ Sincronización completada exitosamente.
+⚡ Nuevos cupos o cambios pendientes por publicar. Publicando a la web en vivo...
+Estado de publicación: ¡Publicado en vivo exitosamente! La página web csd.edu.co se actualizará en unos segundos.
+
+[2026-12-11 08:52:22] Iniciando verificación con EduColombia...
+🔐 [1/3] Iniciando sesión en EduColombia...
+✅ Sesión iniciada con éxito.
+📥 [2/3] Extrayendo prematrículas de los salones...
+  • PREJARDIN   : 3 estudiantes
+  • JARDIN      : 8 estudiantes
+  • TRANSICION  : 13 estudiantes
+  • PRIMERO     : 11 estudiantes
+  • SEGUNDO     : 12 estudiantes
+  • TERCERO     : 18 estudiantes
+  • CUARTO      : 11 estudiantes
+  • QUINTO      : 25 estudiantes
+  • SEXTO       : 33 estudiantes
+  • SEPTIMO     : 31 estudiantes
+  • OCTAVO      : 26 estudiantes
+  • NOVENO      : 22 estudiantes
+  • DECIMO      : 20 estudiantes
+  • UNDECIMO    : 18 estudiantes
+  • SIN ASIGNAR : 18 estudiantes
+
+📊 Total estudiantes: 269 | Confirmados (Cupo Apartado): 188 | Pendientes: 81
+💾 [3/3] Guardado CSV: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_semillero.csv
+  • Verificación de promoción en EduColombia: 220 registros consultados
+💾 Guardado JSON de Reserva de Cupo: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_hash.json
+💾 Guardado JSON de Admisiones y Asignación de Salón (270 registros): C:\Users\julio\dev\sitio-web-csd\src\admisiones\admitidos_hash.json
+✨ Sincronización completada exitosamente.
+✅ Base de datos al día. No hay cambios pendientes.
+
+[2026-12-11 08:55:39] Iniciando verificación con EduColombia...
+🔐 [1/3] Iniciando sesión en EduColombia...
+✅ Sesión iniciada con éxito.
+📥 [2/3] Extrayendo prematrículas de los salones...
+  • PREJARDIN   : 3 estudiantes
+  • JARDIN      : 8 estudiantes
+  • TRANSICION  : 13 estudiantes
+  • PRIMERO     : 11 estudiantes
+  • SEGUNDO     : 12 estudiantes
+  • TERCERO     : 18 estudiantes
+  • CUARTO      : 11 estudiantes
+  • QUINTO      : 25 estudiantes
+  • SEXTO       : 33 estudiantes
+  • SEPTIMO     : 31 estudiantes
+  • OCTAVO      : 26 estudiantes
+  • NOVENO      : 22 estudiantes
+  • DECIMO      : 20 estudiantes
+  • UNDECIMO    : 18 estudiantes
+  • SIN ASIGNAR : 18 estudiantes
+
+📊 Total estudiantes: 269 | Confirmados (Cupo Apartado): 188 | Pendientes: 81
+💾 [3/3] Guardado CSV: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_semillero.csv
+  • Verificación de promoción en EduColombia: 220 registros consultados
+💾 Guardado JSON de Reserva de Cupo: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_hash.json
+💾 Guardado JSON de Admisiones y Asignación de Salón (270 registros): C:\Users\julio\dev\sitio-web-csd\src\admisiones\admitidos_hash.json
+✨ Sincronización completada exitosamente.
+✅ Base de datos al día. No hay cambios pendientes.
+
+[2026-12-11 08:58:56] Iniciando verificación con EduColombia...
+🔐 [1/3] Iniciando sesión en EduColombia...
+✅ Sesión iniciada con éxito.
+📥 [2/3] Extrayendo prematrículas de los salones...
+  • PREJARDIN   : 3 estudiantes
+  • JARDIN      : 8 estudiantes
+  • TRANSICION  : 13 estudiantes
+  • PRIMERO     : 11 estudiantes
+  • SEGUNDO     : 12 estudiantes
+  • TERCERO     : 18 estudiantes
+  • CUARTO      : 11 estudiantes
+  • QUINTO      : 25 estudiantes
+  • SEXTO       : 33 estudiantes
+  • SEPTIMO     : 31 estudiantes
+  • OCTAVO      : 26 estudiantes
+  • NOVENO      : 22 estudiantes
+  • DECIMO      : 20 estudiantes
+  • UNDECIMO    : 18 estudiantes
+  • SIN ASIGNAR : 18 estudiantes
+
+📊 Total estudiantes: 269 | Confirmados (Cupo Apartado): 188 | Pendientes: 81
+💾 [3/3] Guardado CSV: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_semillero.csv
+  • Verificación de promoción en EduColombia: 220 registros consultados
+💾 Guardado JSON de Reserva de Cupo: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_hash.json
+💾 Guardado JSON de Admisiones y Asignación de Salón (270 registros): C:\Users\julio\dev\sitio-web-csd\src\admisiones\admitidos_hash.json
+✨ Sincronización completada exitosamente.
+✅ Base de datos al día. No hay cambios pendientes.
+
+[2026-12-11 09:02:13] Iniciando verificación con EduColombia...
+🔐 [1/3] Iniciando sesión en EduColombia...
+✅ Sesión iniciada con éxito.
+📥 [2/3] Extrayendo prematrículas de los salones...
+  • PREJARDIN   : 3 estudiantes
+  • JARDIN      : 8 estudiantes
+  • TRANSICION  : 13 estudiantes
+  • PRIMERO     : 11 estudiantes
+  • SEGUNDO     : 12 estudiantes
+  • TERCERO     : 18 estudiantes
+  • CUARTO      : 11 estudiantes
+  • QUINTO      : 25 estudiantes
+  • SEXTO       : 33 estudiantes
+  • SEPTIMO     : 31 estudiantes
+  • OCTAVO      : 26 estudiantes
+  • NOVENO      : 22 estudiantes
+  • DECIMO      : 20 estudiantes
+  • UNDECIMO    : 18 estudiantes
+  • SIN ASIGNAR : 18 estudiantes
+
+📊 Total estudiantes: 269 | Confirmados (Cupo Apartado): 188 | Pendientes: 81
+💾 [3/3] Guardado CSV: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_semillero.csv
+  • Verificación de promoción en EduColombia: 220 registros consultados
+💾 Guardado JSON de Reserva de Cupo: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_hash.json
+💾 Guardado JSON de Admisiones y Asignación de Salón (270 registros): C:\Users\julio\dev\sitio-web-csd\src\admisiones\admitidos_hash.json
+✨ Sincronización completada exitosamente.
+✅ Base de datos al día. No hay cambios pendientes.
+
+[2026-12-11 09:05:30] Iniciando verificación con EduColombia...
+🔐 [1/3] Iniciando sesión en EduColombia...
+✅ Sesión iniciada con éxito.
+📥 [2/3] Extrayendo prematrículas de los salones...
+  • PREJARDIN   : 3 estudiantes
+  • JARDIN      : 8 estudiantes
+  • TRANSICION  : 13 estudiantes
+  • PRIMERO     : 11 estudiantes
+  • SEGUNDO     : 12 estudiantes
+  • TERCERO     : 18 estudiantes
+  • CUARTO      : 11 estudiantes
+  • QUINTO      : 25 estudiantes
+  • SEXTO       : 33 estudiantes
+  • SEPTIMO     : 31 estudiantes
+  • OCTAVO      : 26 estudiantes
+  • NOVENO      : 22 estudiantes
+  • DECIMO      : 20 estudiantes
+  • UNDECIMO    : 18 estudiantes
+  • SIN ASIGNAR : 18 estudiantes
+
+📊 Total estudiantes: 269 | Confirmados (Cupo Apartado): 188 | Pendientes: 81
+💾 [3/3] Guardado CSV: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_semillero.csv
+  • Verificación de promoción en EduColombia: 220 registros consultados
+💾 Guardado JSON de Reserva de Cupo: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_hash.json
+💾 Guardado JSON de Admisiones y Asignación de Salón (270 registros): C:\Users\julio\dev\sitio-web-csd\src\admisiones\admitidos_hash.json
+✨ Sincronización completada exitosamente.
+✅ Base de datos al día. No hay cambios pendientes.
+
+[2026-12-11 09:08:49] Iniciando verificación con EduColombia...
+🔐 [1/3] Iniciando sesión en EduColombia...
+✅ Sesión iniciada con éxito.
+📥 [2/3] Extrayendo prematrículas de los salones...
+  • PREJARDIN   : 3 estudiantes
+  • JARDIN      : 8 estudiantes
+  • TRANSICION  : 13 estudiantes
+  • PRIMERO     : 11 estudiantes
+  • SEGUNDO     : 12 estudiantes
+  • TERCERO     : 18 estudiantes
+  • CUARTO      : 11 estudiantes
+  • QUINTO      : 25 estudiantes
+  • SEXTO       : 33 estudiantes
+  • SEPTIMO     : 31 estudiantes
+  • OCTAVO      : 26 estudiantes
+  • NOVENO      : 22 estudiantes
+  • DECIMO      : 20 estudiantes
+  • UNDECIMO    : 18 estudiantes
+  • SIN ASIGNAR : 18 estudiantes
+
+📊 Total estudiantes: 269 | Confirmados (Cupo Apartado): 188 | Pendientes: 81
+💾 [3/3] Guardado CSV: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_semillero.csv
+  • Verificación de promoción en EduColombia: 220 registros consultados
+💾 Guardado JSON de Reserva de Cupo: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_hash.json
+💾 Guardado JSON de Admisiones y Asignación de Salón (270 registros): C:\Users\julio\dev\sitio-web-csd\src\admisiones\admitidos_hash.json
+✨ Sincronización completada exitosamente.
+✅ Base de datos al día. No hay cambios pendientes.
+
+[2026-12-11 09:12:08] Iniciando verificación con EduColombia...
+🔐 [1/3] Iniciando sesión en EduColombia...
+✅ Sesión iniciada con éxito.
+📥 [2/3] Extrayendo prematrículas de los salones...
+  • PREJARDIN   : 3 estudiantes
+  • JARDIN      : 8 estudiantes
+  • TRANSICION  : 13 estudiantes
+  • PRIMERO     : 11 estudiantes
+  • SEGUNDO     : 12 estudiantes
+  • TERCERO     : 18 estudiantes
+  • CUARTO      : 11 estudiantes
+  • QUINTO      : 25 estudiantes
+  • SEXTO       : 33 estudiantes
+  • SEPTIMO     : 31 estudiantes
+  • OCTAVO      : 26 estudiantes
+  • NOVENO      : 22 estudiantes
+  • DECIMO      : 20 estudiantes
+  • UNDECIMO    : 18 estudiantes
+  • SIN ASIGNAR : 18 estudiantes
+
+📊 Total estudiantes: 269 | Confirmados (Cupo Apartado): 188 | Pendientes: 81
+💾 [3/3] Guardado CSV: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_semillero.csv
+  • Verificación de promoción en EduColombia: 220 registros consultados
+💾 Guardado JSON de Reserva de Cupo: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_hash.json
+💾 Guardado JSON de Admisiones y Asignación de Salón (270 registros): C:\Users\julio\dev\sitio-web-csd\src\admisiones\admitidos_hash.json
+✨ Sincronización completada exitosamente.
+✅ Base de datos al día. No hay cambios pendientes.
+
+[2026-12-11 09:15:25] Iniciando verificación con EduColombia...
+🔐 [1/3] Iniciando sesión en EduColombia...
+✅ Sesión iniciada con éxito.
+📥 [2/3] Extrayendo prematrículas de los salones...
+  • PREJARDIN   : 3 estudiantes
+  • JARDIN      : 8 estudiantes
+  • TRANSICION  : 13 estudiantes
+  • PRIMERO     : 11 estudiantes
+  • SEGUNDO     : 12 estudiantes
+  • TERCERO     : 18 estudiantes
+  • CUARTO      : 11 estudiantes
+  • QUINTO      : 25 estudiantes
+  • SEXTO       : 33 estudiantes
+  • SEPTIMO     : 31 estudiantes
+  • OCTAVO      : 26 estudiantes
+  • NOVENO      : 22 estudiantes
+  • DECIMO      : 20 estudiantes
+  • UNDECIMO    : 18 estudiantes
+  • SIN ASIGNAR : 18 estudiantes
+
+📊 Total estudiantes: 269 | Confirmados (Cupo Apartado): 188 | Pendientes: 81
+💾 [3/3] Guardado CSV: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_semillero.csv
+  • Verificación de promoción en EduColombia: 220 registros consultados
+💾 Guardado JSON de Reserva de Cupo: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_hash.json
+💾 Guardado JSON de Admisiones y Asignación de Salón (270 registros): C:\Users\julio\dev\sitio-web-csd\src\admisiones\admitidos_hash.json
+✨ Sincronización completada exitosamente.
+✅ Base de datos al día. No hay cambios pendientes.
+
+[2026-12-11 09:18:44] Iniciando verificación con EduColombia...
+🔐 [1/3] Iniciando sesión en EduColombia...
+✅ Sesión iniciada con éxito.
+📥 [2/3] Extrayendo prematrículas de los salones...
+  • PREJARDIN   : 3 estudiantes
+  • JARDIN      : 8 estudiantes
+  • TRANSICION  : 13 estudiantes
+  • PRIMERO     : 11 estudiantes
+  • SEGUNDO     : 12 estudiantes
+  • TERCERO     : 18 estudiantes
+  • CUARTO      : 11 estudiantes
+  • QUINTO      : 25 estudiantes
+  • SEXTO       : 33 estudiantes
+  • SEPTIMO     : 31 estudiantes
+  • OCTAVO      : 26 estudiantes
+  • NOVENO      : 22 estudiantes
+  • DECIMO      : 20 estudiantes
+  • UNDECIMO    : 18 estudiantes
+  • SIN ASIGNAR : 18 estudiantes
+
+📊 Total estudiantes: 269 | Confirmados (Cupo Apartado): 188 | Pendientes: 81
+💾 [3/3] Guardado CSV: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_semillero.csv
+  • Verificación de promoción en EduColombia: 220 registros consultados
+💾 Guardado JSON de Reserva de Cupo: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_hash.json
+💾 Guardado JSON de Admisiones y Asignación de Salón (270 registros): C:\Users\julio\dev\sitio-web-csd\src\admisiones\admitidos_hash.json
+✨ Sincronización completada exitosamente.
+✅ Base de datos al día. No hay cambios pendientes.
+
+[2026-12-11 09:22:02] Iniciando verificación con EduColombia...
+🔐 [1/3] Iniciando sesión en EduColombia...
+✅ Sesión iniciada con éxito.
+📥 [2/3] Extrayendo prematrículas de los salones...
+  • PREJARDIN   : 3 estudiantes
+  • JARDIN      : 8 estudiantes
+  • TRANSICION  : 13 estudiantes
+  • PRIMERO     : 11 estudiantes
+  • SEGUNDO     : 12 estudiantes
+  • TERCERO     : 18 estudiantes
+  • CUARTO      : 11 estudiantes
+  • QUINTO      : 25 estudiantes
+  • SEXTO       : 33 estudiantes
+  • SEPTIMO     : 31 estudiantes
+  • OCTAVO      : 26 estudiantes
+  • NOVENO      : 22 estudiantes
+  • DECIMO      : 20 estudiantes
+  • UNDECIMO    : 18 estudiantes
+  • SIN ASIGNAR : 18 estudiantes
+
+📊 Total estudiantes: 269 | Confirmados (Cupo Apartado): 188 | Pendientes: 81
+💾 [3/3] Guardado CSV: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_semillero.csv
+  • Verificación de promoción en EduColombia: 220 registros consultados
+💾 Guardado JSON de Reserva de Cupo: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_hash.json
+💾 Guardado JSON de Admisiones y Asignación de Salón (270 registros): C:\Users\julio\dev\sitio-web-csd\src\admisiones\admitidos_hash.json
+✨ Sincronización completada exitosamente.
+✅ Base de datos al día. No hay cambios pendientes.
+
+[2026-12-11 09:25:19] Iniciando verificación con EduColombia...
+🔐 [1/3] Iniciando sesión en EduColombia...
+✅ Sesión iniciada con éxito.
+📥 [2/3] Extrayendo prematrículas de los salones...
+  • PREJARDIN   : 3 estudiantes
+  • JARDIN      : 8 estudiantes
+  • TRANSICION  : 13 estudiantes
+  • PRIMERO     : 11 estudiantes
+  • SEGUNDO     : 12 estudiantes
+  • TERCERO     : 18 estudiantes
+  • CUARTO      : 11 estudiantes
+  • QUINTO      : 25 estudiantes
+  • SEXTO       : 33 estudiantes
+  • SEPTIMO     : 31 estudiantes
+  • OCTAVO      : 26 estudiantes
+  • NOVENO      : 22 estudiantes
+  • DECIMO      : 20 estudiantes
+  • UNDECIMO    : 18 estudiantes
+  • SIN ASIGNAR : 18 estudiantes
+
+📊 Total estudiantes: 269 | Confirmados (Cupo Apartado): 188 | Pendientes: 81
+💾 [3/3] Guardado CSV: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_semillero.csv
+  • Verificación de promoción en EduColombia: 220 registros consultados
+💾 Guardado JSON de Reserva de Cupo: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_hash.json
+💾 Guardado JSON de Admisiones y Asignación de Salón (270 registros): C:\Users\julio\dev\sitio-web-csd\src\admisiones\admitidos_hash.json
+✨ Sincronización completada exitosamente.
+✅ Base de datos al día. No hay cambios pendientes.
+
+[2026-12-11 09:28:37] Iniciando verificación con EduColombia...
+🔐 [1/3] Iniciando sesión en EduColombia...
+✅ Sesión iniciada con éxito.
+📥 [2/3] Extrayendo prematrículas de los salones...
+  • PREJARDIN   : 3 estudiantes
+  • JARDIN      : 8 estudiantes
+  • TRANSICION  : 13 estudiantes
+  • PRIMERO     : 11 estudiantes
+  • SEGUNDO     : 12 estudiantes
+  • TERCERO     : 18 estudiantes
+  • CUARTO      : 11 estudiantes
+  • QUINTO      : 25 estudiantes
+  • SEXTO       : 33 estudiantes
+  • SEPTIMO     : 31 estudiantes
+  • OCTAVO      : 26 estudiantes
+  • NOVENO      : 22 estudiantes
+  • DECIMO      : 20 estudiantes
+  • UNDECIMO    : 18 estudiantes
+  • SIN ASIGNAR : 18 estudiantes
+
+📊 Total estudiantes: 269 | Confirmados (Cupo Apartado): 188 | Pendientes: 81
+💾 [3/3] Guardado CSV: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_semillero.csv
+  • Verificación de promoción en EduColombia: 220 registros consultados
+💾 Guardado JSON de Reserva de Cupo: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_hash.json
+💾 Guardado JSON de Admisiones y Asignación de Salón (270 registros): C:\Users\julio\dev\sitio-web-csd\src\admisiones\admitidos_hash.json
+✨ Sincronización completada exitosamente.
+✅ Base de datos al día. No hay cambios pendientes.
+
+[2026-12-11 09:31:54] Iniciando verificación con EduColombia...
+🔐 [1/3] Iniciando sesión en EduColombia...
+✅ Sesión iniciada con éxito.
+📥 [2/3] Extrayendo prematrículas de los salones...
+  • PREJARDIN   : 3 estudiantes
+  • JARDIN      : 8 estudiantes
+  • TRANSICION  : 13 estudiantes
+  • PRIMERO     : 11 estudiantes
+  • SEGUNDO     : 12 estudiantes
+  • TERCERO     : 18 estudiantes
+  • CUARTO      : 11 estudiantes
+  • QUINTO      : 25 estudiantes
+  • SEXTO       : 33 estudiantes
+  • SEPTIMO     : 31 estudiantes
+  • OCTAVO      : 26 estudiantes
+  • NOVENO      : 22 estudiantes
+  • DECIMO      : 20 estudiantes
+  • UNDECIMO    : 18 estudiantes
+  • SIN ASIGNAR : 18 estudiantes
+
+📊 Total estudiantes: 269 | Confirmados (Cupo Apartado): 188 | Pendientes: 81
+💾 [3/3] Guardado CSV: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_semillero.csv
+  • Verificación de promoción en EduColombia: 220 registros consultados
+💾 Guardado JSON de Reserva de Cupo: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_hash.json
+💾 Guardado JSON de Admisiones y Asignación de Salón (270 registros): C:\Users\julio\dev\sitio-web-csd\src\admisiones\admitidos_hash.json
+✨ Sincronización completada exitosamente.
+✅ Base de datos al día. No hay cambios pendientes.
+
+[2026-12-11 09:35:11] Iniciando verificación con EduColombia...
+🔐 [1/3] Iniciando sesión en EduColombia...
+✅ Sesión iniciada con éxito.
+📥 [2/3] Extrayendo prematrículas de los salones...
+  • PREJARDIN   : 3 estudiantes
+  • JARDIN      : 8 estudiantes
+  • TRANSICION  : 13 estudiantes
+  • PRIMERO     : 11 estudiantes
+  • SEGUNDO     : 12 estudiantes
+  • TERCERO     : 18 estudiantes
+  • CUARTO      : 11 estudiantes
+  • QUINTO      : 25 estudiantes
+  • SEXTO       : 33 estudiantes
+  • SEPTIMO     : 31 estudiantes
+  • OCTAVO      : 26 estudiantes
+  • NOVENO      : 22 estudiantes
+  • DECIMO      : 20 estudiantes
+  • UNDECIMO    : 18 estudiantes
+  • SIN ASIGNAR : 18 estudiantes
+
+📊 Total estudiantes: 269 | Confirmados (Cupo Apartado): 188 | Pendientes: 81
+💾 [3/3] Guardado CSV: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_semillero.csv
+  • Verificación de promoción en EduColombia: 220 registros consultados
+💾 Guardado JSON de Reserva de Cupo: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_hash.json
+💾 Guardado JSON de Admisiones y Asignación de Salón (270 registros): C:\Users\julio\dev\sitio-web-csd\src\admisiones\admitidos_hash.json
+✨ Sincronización completada exitosamente.
+✅ Base de datos al día. No hay cambios pendientes.
+
+[2026-12-11 09:38:29] Iniciando verificación con EduColombia...
+🔐 [1/3] Iniciando sesión en EduColombia...
+✅ Sesión iniciada con éxito.
+📥 [2/3] Extrayendo prematrículas de los salones...
+  • PREJARDIN   : 3 estudiantes
+  • JARDIN      : 8 estudiantes
+  • TRANSICION  : 13 estudiantes
+  • PRIMERO     : 11 estudiantes
+  • SEGUNDO     : 12 estudiantes
+  • TERCERO     : 18 estudiantes
+  • CUARTO      : 11 estudiantes
+  • QUINTO      : 25 estudiantes
+  • SEXTO       : 33 estudiantes
+  • SEPTIMO     : 31 estudiantes
+  • OCTAVO      : 26 estudiantes
+  • NOVENO      : 22 estudiantes
+  • DECIMO      : 20 estudiantes
+  • UNDECIMO    : 18 estudiantes
+  • SIN ASIGNAR : 19 estudiantes
+
+📊 Total estudiantes: 270 | Confirmados (Cupo Apartado): 188 | Pendientes: 82
+💾 [3/3] Guardado CSV: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_semillero.csv
+  • Verificación de promoción en EduColombia: 220 registros consultados
+💾 Guardado JSON de Reserva de Cupo: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_hash.json
+💾 Guardado JSON de Admisiones y Asignación de Salón (271 registros): C:\Users\julio\dev\sitio-web-csd\src\admisiones\admitidos_hash.json
+✨ Sincronización completada exitosamente.
+⚡ Nuevos cupos o cambios pendientes por publicar. Publicando a la web en vivo...
+Estado de publicación: ¡Publicado en vivo exitosamente! La página web csd.edu.co se actualizará en unos segundos.
+
+[2026-12-11 09:41:52] Iniciando verificación con EduColombia...
+🔐 [1/3] Iniciando sesión en EduColombia...
+✅ Sesión iniciada con éxito.
+📥 [2/3] Extrayendo prematrículas de los salones...
+  • PREJARDIN   : 3 estudiantes
+  • JARDIN      : 8 estudiantes
+  • TRANSICION  : 13 estudiantes
+  • PRIMERO     : 11 estudiantes
+  • SEGUNDO     : 12 estudiantes
+  • TERCERO     : 18 estudiantes
+  • CUARTO      : 11 estudiantes
+  • QUINTO      : 25 estudiantes
+  • SEXTO       : 33 estudiantes
+  • SEPTIMO     : 31 estudiantes
+  • OCTAVO      : 26 estudiantes
+  • NOVENO      : 22 estudiantes
+  • DECIMO      : 20 estudiantes
+  • UNDECIMO    : 18 estudiantes
+  • SIN ASIGNAR : 19 estudiantes
+
+📊 Total estudiantes: 270 | Confirmados (Cupo Apartado): 188 | Pendientes: 82
+💾 [3/3] Guardado CSV: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_semillero.csv
+  • Verificación de promoción en EduColombia: 220 registros consultados
+💾 Guardado JSON de Reserva de Cupo: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_hash.json
+💾 Guardado JSON de Admisiones y Asignación de Salón (271 registros): C:\Users\julio\dev\sitio-web-csd\src\admisiones\admitidos_hash.json
+✨ Sincronización completada exitosamente.
+✅ Base de datos al día. No hay cambios pendientes.
+
+[2026-12-11 09:45:10] Iniciando verificación con EduColombia...
+🔐 [1/3] Iniciando sesión en EduColombia...
+✅ Sesión iniciada con éxito.
+📥 [2/3] Extrayendo prematrículas de los salones...
+  • PREJARDIN   : 3 estudiantes
+  • JARDIN      : 8 estudiantes
+  • TRANSICION  : 13 estudiantes
+  • PRIMERO     : 11 estudiantes
+  • SEGUNDO     : 12 estudiantes
+  • TERCERO     : 18 estudiantes
+  • CUARTO      : 11 estudiantes
+  • QUINTO      : 25 estudiantes
+  • SEXTO       : 33 estudiantes
+  • SEPTIMO     : 31 estudiantes
+  • OCTAVO      : 26 estudiantes
+  • NOVENO      : 22 estudiantes
+  • DECIMO      : 20 estudiantes
+  • UNDECIMO    : 18 estudiantes
+  • SIN ASIGNAR : 19 estudiantes
+
+📊 Total estudiantes: 270 | Confirmados (Cupo Apartado): 188 | Pendientes: 82
+💾 [3/3] Guardado CSV: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_semillero.csv
+  • Verificación de promoción en EduColombia: 220 registros consultados
+💾 Guardado JSON de Reserva de Cupo: C:\Users\julio\dev\sitio-web-csd\src\reserva-cupo\prematriculas_hash.json
+💾 Guardado JSON de Admisiones y Asignación de Salón (271 registros): C:\Users\julio\dev\sitio-web-csd\src\admisiones\admitidos_hash.json
+✨ Sincronización completada exitosamente.
+✅ Base de datos al día. No hay cambios pendientes.
+
+[2026-12-11 09:48:26] Iniciando verificación con EduColombia...
+🔐 [1/3] Iniciando sesión en EduColombia...
+❌ Error conectando a EduColombia: <urlopen error [Errno 11001] getaddrinfo failed>
