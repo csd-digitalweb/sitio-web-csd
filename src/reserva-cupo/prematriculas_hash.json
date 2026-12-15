@@ -179,15 +179,6 @@
     "estado": "Confirma Sigue",
     "promovido": 0
   },
-  "b4c6c94f54ca2d1dee13de765947a7df8507069442947cb3b8899b84ac300e43": {
-    "nombre": "Santiago Zanabria Uriel Sebastian",
-    "doc": "1097216110",
-    "grado": "TRANSICION",
-    "grado_siguiente": "PRIMERO",
-    "pin": "312-9CD86EDA",
-    "estado": "Confirma Sigue",
-    "promovido": 0
-  },
   "a46c0197e7bc910fd529b38890badf83e52b89988ed68e89b66ce8a1fb9aea5e": {
     "nombre": "Sepulveda Hernandez Nicolas Andres",
     "doc": "1097922547",
@@ -212,6 +203,15 @@
     "grado": "TRANSICION",
     "grado_siguiente": "PRIMERO",
     "pin": "312-12EFBF6B",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "b4c6c94f54ca2d1dee13de765947a7df8507069442947cb3b8899b84ac300e43": {
+    "nombre": "Santiago Zanabria Uriel Sebastian",
+    "doc": "1097216110",
+    "grado": "TRANSICION",
+    "grado_siguiente": "PRIMERO",
+    "pin": "312-9CD86EDA",
     "estado": "Confirma Sigue",
     "promovido": 0
   },
@@ -1151,24 +1151,6 @@
     "estado": "Confirma Sigue",
     "promovido": 0
   },
-  "c3a165c190442cc7589d4f156c2a60554fe8e17899e17f55b72fad30b44eadfa": {
-    "nombre": "Moreno Dueñaz Santiago",
-    "doc": "1095583193",
-    "grado": "SEXTO",
-    "grado_siguiente": "SEPTIMO",
-    "pin": "312-A05FED46",
-    "estado": "Confirma Sigue",
-    "promovido": 0
-  },
-  "f30f1a8dc9b94e1e870ee8e3f9c991db706034ed5479ecd712363edbf3786c30": {
-    "nombre": "Villamizar Jaimes Yerick Camilo",
-    "doc": "1097123453",
-    "grado": "SEXTO",
-    "grado_siguiente": "SEPTIMO",
-    "pin": "312-2CA586DD",
-    "estado": "Confirma Sigue",
-    "promovido": 0
-  },
   "e04d6a6851b23aa4397f613ba5704d9708c76945de6b1cc983742c9868886a5a": {
     "nombre": "Acosta Gutierrez William Alfonsi",
     "doc": "1043695314",
@@ -1196,12 +1178,30 @@
     "estado": "Confirma Sigue",
     "promovido": 0
   },
+  "c3a165c190442cc7589d4f156c2a60554fe8e17899e17f55b72fad30b44eadfa": {
+    "nombre": "Moreno Dueñaz Santiago",
+    "doc": "1095583193",
+    "grado": "SEXTO",
+    "grado_siguiente": "SEPTIMO",
+    "pin": "312-A05FED46",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
   "e73a333d5cab84008398cf0c2008beca16cf2f7917ae20a79eb384174a596de9": {
     "nombre": "Mosquera Galeano Maria Fernanda",
     "doc": "1096703954",
     "grado": "SEXTO",
     "grado_siguiente": "SEPTIMO",
     "pin": "312-B798CCDB",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "f30f1a8dc9b94e1e870ee8e3f9c991db706034ed5479ecd712363edbf3786c30": {
+    "nombre": "Villamizar Jaimes Yerick Camilo",
+    "doc": "1097123453",
+    "grado": "SEXTO",
+    "grado_siguiente": "SEPTIMO",
+    "pin": "312-2CA586DD",
     "estado": "Confirma Sigue",
     "promovido": 0
   },
