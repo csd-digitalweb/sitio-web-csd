@@ -1274,7 +1274,7 @@
     "grado": "SEPTIMO",
     "grado_siguiente": "OCTAVO",
     "pin": "312-27443BD8",
-    "estado": "Sin Confirmar",
+    "estado": "Confirma Sigue",
     "promovido": 0
   },
   "0ea5bad8bfa757fa22c75cbb9a60ee98871b74e674830130dc211f082e0daa31": {
@@ -2021,7 +2021,7 @@
     "grado": "DECIMO",
     "grado_siguiente": "UNDECIMO",
     "pin": "312-E394C899",
-    "estado": "Sin Confirmar",
+    "estado": "Confirma Sigue",
     "promovido": 0
   },
   "cf99ee5cc5fbe627c0ec1fd90d3256ea411fd27a387eacb4b3724bd86d41fd7b": {
