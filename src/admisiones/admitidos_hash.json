@@ -2708,5 +2708,15 @@
     "doc_acudiente": "",
     "celular": "",
     "estado_pago": "PENDIENTE"
+  },
+  "ce15b7e80e5cc9fe6277166989b7770a74c62763d35ac64001cf3f56d270aa0e": {
+    "doc": "1097153756",
+    "nombre": "",
+    "grado_2027": "SIN ASIGNAR",
+    "salon": "SIN ASIGNAR",
+    "acudiente": "Acudiente Registrado",
+    "doc_acudiente": "",
+    "celular": "",
+    "estado_pago": "PENDIENTE"
   }
 }
