@@ -17,6 +17,15 @@
     "estado": "Confirma Sigue",
     "promovido": 0
   },
+  "63a6bdf2f76fcaeabf387e10091e4a574089a3e9d34337c74248afb286516eb3": {
+    "nombre": "Mosquera Valderrama Thiago Nicolas",
+    "doc": "1097923625",
+    "grado": "PREJARDIN",
+    "grado_siguiente": "JARDIN",
+    "pin": "312-DC922497",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
   "105de2b82629a2f75c9607bc59d2b7c34e778ff5fa6b794d4384db5fd06edff5": {
     "nombre": "Quiñonez Herrera Yecid Oswaldo",
     "doc": "1095848193",
@@ -1724,6 +1733,204 @@
     "grado": "OCTAVO",
     "grado_siguiente": "NOVENO",
     "pin": "312-2D27A8E7",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "26f885d6e619f10dda28fd989271f200c1c499083f9adc9a83bd515813db137d": {
+    "nombre": "Barrera Garcia Michelle Vanesa",
+    "doc": "1097113062",
+    "grado": "NOVENO",
+    "grado_siguiente": "DECIMO",
+    "pin": "312-E1AB8B83",
+    "estado": "Sin Confirmar",
+    "promovido": 0
+  },
+  "19f39c53259856bdcb3bb739d38e3290a0a506b278e64d0eb96a24ff8be81d99": {
+    "nombre": "Afanador Plata Sharit Valeria",
+    "doc": "1097116175",
+    "grado": "NOVENO",
+    "grado_siguiente": "DECIMO",
+    "pin": "312-BF85D1F8",
+    "estado": "Sin Confirmar",
+    "promovido": 0
+  },
+  "67c1c3af5241c0d447f704935ec1d440872ac252464d62843f934ee2daf6b2fa": {
+    "nombre": "Baez Guios Juanita",
+    "doc": "1095816732",
+    "grado": "NOVENO",
+    "grado_siguiente": "DECIMO",
+    "pin": "312-21523741",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "c792f36cadba1090d0b6fd74a0782e86004037f9a8db8968d9279fe128471509": {
+    "nombre": "Ballesteros Porras Maria Alejandra",
+    "doc": "1097113962",
+    "grado": "NOVENO",
+    "grado_siguiente": "DECIMO",
+    "pin": "312-01FE4BB2",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "9df755ac4123af00ab4c35b5243e3bb3623670c7b4fea9f2a96992f430b61422": {
+    "nombre": "Bautista Landinez Danna Valentina",
+    "doc": "1100960662",
+    "grado": "NOVENO",
+    "grado_siguiente": "DECIMO",
+    "pin": "312-9F4B07B9",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "bfaa161070cd17520f7f4bd22a39a2a48a4552bb328186fe407c1b046f46295f": {
+    "nombre": "Carvajal Bernal Jeferson",
+    "doc": "1095933592",
+    "grado": "NOVENO",
+    "grado_siguiente": "DECIMO",
+    "pin": "312-B51F5DBF",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "157a3435e2ee65263fe80791959e098a2511303afb5e6eb3c53cbd052f4c51ec": {
+    "nombre": "Garavito Gomez Yilber Andrey",
+    "doc": "1095809723",
+    "grado": "NOVENO",
+    "grado_siguiente": "DECIMO",
+    "pin": "312-1391B062",
+    "estado": "Sin Confirmar",
+    "promovido": 0
+  },
+  "99d8e86278039d1d3a5d88ca53ed23ceaccf661d3841125efaf7d6720909f488": {
+    "nombre": "Gomez Gomez Jesus David",
+    "doc": "1099743435",
+    "grado": "NOVENO",
+    "grado_siguiente": "DECIMO",
+    "pin": "312-41B78B8A",
+    "estado": "Sin Confirmar",
+    "promovido": 0
+  },
+  "cd6323ff2615daaa864dc5bb30bb45ff38c8a75df8672c53eae6ffc4c6d2ad12": {
+    "nombre": "Lozano Diaz Osiris Yuliana",
+    "doc": "1097915886",
+    "grado": "NOVENO",
+    "grado_siguiente": "DECIMO",
+    "pin": "312-C7793209",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "dc087979e261e981ccb5f4062137202f5208b7a3e8d19912e2175f24af668bf1": {
+    "nombre": "Monsalve Monsalve Lizeth Carolina",
+    "doc": "1142718944",
+    "grado": "NOVENO",
+    "grado_siguiente": "DECIMO",
+    "pin": "312-2E30FE71",
+    "estado": "Sin Confirmar",
+    "promovido": 0
+  },
+  "e03cabb3d7adc41bb0df650d46b4927bd910535b61dbae08c3a8f77edf64ef82": {
+    "nombre": "Murillo Zolipa Faber Sneider",
+    "doc": "1097786778",
+    "grado": "NOVENO",
+    "grado_siguiente": "DECIMO",
+    "pin": "312-2EC7ECF4",
+    "estado": "Sin Confirmar",
+    "promovido": 0
+  },
+  "7955411493bf0f635c8b13dedcd019199f67c572af8511b3dee0d0e98409ab93": {
+    "nombre": "Naranjo Angulo Juan Camilo",
+    "doc": "1097787774",
+    "grado": "NOVENO",
+    "grado_siguiente": "DECIMO",
+    "pin": "312-DAE37B5B",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "27cbefa1d82ea761320699fc8fa34cee81d69a531421c5d3a45048ce63643082": {
+    "nombre": "Paredes Prada Iker David",
+    "doc": "1095818732",
+    "grado": "NOVENO",
+    "grado_siguiente": "DECIMO",
+    "pin": "312-B14CE27A",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "5ff9589cbba871f67d97465a9f9811c4fcf0dfe5aa6f1111ee5f0b08e7fc561b": {
+    "nombre": "Parra Torres Jensie Anahi",
+    "doc": "1185714471",
+    "grado": "NOVENO",
+    "grado_siguiente": "DECIMO",
+    "pin": "312-877A450A",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "bbe4034f6345a4025b44523283a0bb6f95a5b423b6fbe7b9fe39c0518e8aa151": {
+    "nombre": "Pertuz Peñaloza Gabriela",
+    "doc": "1097915457",
+    "grado": "NOVENO",
+    "grado_siguiente": "DECIMO",
+    "pin": "312-646EEA14",
+    "estado": "Sin Confirmar",
+    "promovido": 0
+  },
+  "b3b3dce1a09295f60dad477b4f88592ea4749cbcfb4ddf1f635dca9cee71abe4": {
+    "nombre": "Porras Fernandez Karol Michelle",
+    "doc": "1097109272",
+    "grado": "NOVENO",
+    "grado_siguiente": "DECIMO",
+    "pin": "312-06451D0B",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "0dee512168225a7fe3585948ec8f52b2db28f437db05d69d6c846e0186794682": {
+    "nombre": "Rivera Muños Karol Sarid",
+    "doc": "1095819875",
+    "grado": "NOVENO",
+    "grado_siguiente": "DECIMO",
+    "pin": "312-971681B4",
+    "estado": "Sin Confirmar",
+    "promovido": 0
+  },
+  "c01f06cbdf02a4971ca0dcf0c3113034e1601834eee23a6788d2502014cf24e5": {
+    "nombre": "Rodriguez Carrero Evelyn",
+    "doc": "1030181705",
+    "grado": "NOVENO",
+    "grado_siguiente": "DECIMO",
+    "pin": "312-1A635300",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "d9ef816b7a1251e9fa7dd02f1db6515bcd781a8061a64f93aa304fe7dda51b8d": {
+    "nombre": "Sepulveda Carrero Maria Jose",
+    "doc": "1142619412",
+    "grado": "NOVENO",
+    "grado_siguiente": "DECIMO",
+    "pin": "312-49F4D9D4",
+    "estado": "Sin Confirmar",
+    "promovido": 0
+  },
+  "189391e6708c2f4e34207d62bf245001bda12d2b178f7027eac4d9c31e63e7fa": {
+    "nombre": "Valencia Arias Daniel Felipe",
+    "doc": "1185714375",
+    "grado": "NOVENO",
+    "grado_siguiente": "DECIMO",
+    "pin": "312-E41EB9D8",
+    "estado": "Confirma Sigue",
+    "promovido": 0
+  },
+  "254e41260c7fa46e928c31741459d275b3b26c687144c92c7294d693396e70c7": {
+    "nombre": "Vega Santos Juan Jose",
+    "doc": "1185714510",
+    "grado": "NOVENO",
+    "grado_siguiente": "DECIMO",
+    "pin": "312-D024D0AC",
+    "estado": "Sin Confirmar",
+    "promovido": 0
+  },
+  "08165c7c535adb1ea6dcf364c639baacf4f29576f6887bf5f5cd7ba124875ad9": {
+    "nombre": "Perez Florez Keyla Salome",
+    "doc": "1095818737",
+    "grado": "NOVENO",
+    "grado_siguiente": "DECIMO",
+    "pin": "312-D6E434F7",
     "estado": "Confirma Sigue",
     "promovido": 0
   },
