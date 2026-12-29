@@ -2718,5 +2718,195 @@
     "doc_acudiente": "",
     "celular": "",
     "estado_pago": "PENDIENTE"
+  },
+  "729033868c7ffbd626924998768f963e204701adc335a81c9dad8f80e13541a9": {
+    "doc": "10024596472",
+    "nombre": "Castañeda Rincon Adriana Ivonee",
+    "grado_2027": "PRIMERO",
+    "salon": "TRANSICION",
+    "acudiente": "Acudiente Registrado",
+    "doc_acudiente": "",
+    "celular": "",
+    "estado_pago": "PENDIENTE"
+  },
+  "7190da5b183a280aa84d3e0de0c4be853872a2794b1d96eee4fd658f4f3d6d35": {
+    "doc": "486465464",
+    "nombre": "Castaño Rovira Paula Andrea",
+    "grado_2027": "PRIMERO",
+    "salon": "TRANSICION",
+    "acudiente": "Acudiente Registrado",
+    "doc_acudiente": "",
+    "celular": "",
+    "estado_pago": "PENDIENTE"
+  },
+  "6b3fa5cdb7dba6518995f54413006f423210a619e2aa7d1568b169092ed403dd": {
+    "doc": "1145327498",
+    "nombre": "Cruz Sosa Samuel Orlando",
+    "grado_2027": "PRIMERO",
+    "salon": "TRANSICION",
+    "acudiente": "Acudiente Registrado",
+    "doc_acudiente": "",
+    "celular": "",
+    "estado_pago": "PENDIENTE"
+  },
+  "e011ebff09fdda4f48ee7f1b7454a9ade38ef008623ceffe3e829ac349232fbf": {
+    "doc": "464646464",
+    "nombre": "Duarte Becerra Constanza Ivonne",
+    "grado_2027": "PRIMERO",
+    "salon": "TRANSICION",
+    "acudiente": "Acudiente Registrado",
+    "doc_acudiente": "",
+    "celular": "",
+    "estado_pago": "PENDIENTE"
+  },
+  "ae62ea0ad530aecfde4f75f50dc404b8b52eee84c528c62f3ff4f7df659f5b03": {
+    "doc": "466125894",
+    "nombre": "Fonseca Becerra Rocio Tatiana",
+    "grado_2027": "PRIMERO",
+    "salon": "TRANSICION",
+    "acudiente": "Acudiente Registrado",
+    "doc_acudiente": "",
+    "celular": "",
+    "estado_pago": "PENDIENTE"
+  },
+  "715ed8740393617a4a792c1f501028ff5afb0a3ae679cff53d319b6cefc65549": {
+    "doc": "46587245",
+    "nombre": "González Corredor Zenaida Marí­a",
+    "grado_2027": "PRIMERO",
+    "salon": "TRANSICION",
+    "acudiente": "Acudiente Registrado",
+    "doc_acudiente": "",
+    "celular": "",
+    "estado_pago": "PENDIENTE"
+  },
+  "f72e43483a4aa2d48ed7a012f6bd59686540379e46507c924d56febd72436d0d": {
+    "doc": "2154156451",
+    "nombre": "Linares Pulido Carlos",
+    "grado_2027": "PRIMERO",
+    "salon": "TRANSICION",
+    "acudiente": "Acudiente Registrado",
+    "doc_acudiente": "",
+    "celular": "",
+    "estado_pago": "PENDIENTE"
+  },
+  "8bb0cf6eb9b17d0f7d22b456f121257dc1254e1f01665370476383ea776df414": {
+    "doc": "1234567",
+    "nombre": "Manosalva Ferrer Andrés Mauricio",
+    "grado_2027": "PRIMERO",
+    "salon": "TRANSICION",
+    "acudiente": "Acudiente Registrado",
+    "doc_acudiente": "",
+    "celular": "",
+    "estado_pago": "PENDIENTE"
+  },
+  "27e207653fbc09a0c4efa7671e3e6ed02ec74dde0990485c221dd4f1f2bbd0ca": {
+    "doc": "789654123",
+    "nombre": "Solano Vergara Carlos Hernan",
+    "grado_2027": "PRIMERO",
+    "salon": "TRANSICION",
+    "acudiente": "Acudiente Registrado",
+    "doc_acudiente": "",
+    "celular": "",
+    "estado_pago": "PENDIENTE"
+  },
+  "a85b07b0b9685dd8030a757aa5d483bca482128bfbced8619d6a624ade98a4f3": {
+    "doc": "6548885522",
+    "nombre": "Durán Fonseca Gonzalo Esteban",
+    "grado_2027": "SEGUNDO",
+    "salon": "PRIMERO",
+    "acudiente": "Acudiente Registrado",
+    "doc_acudiente": "",
+    "celular": "",
+    "estado_pago": "PENDIENTE"
+  },
+  "2e1154c542fba3c0033e83f95baf0b42d4036b3565cd4f7e2af71e33a1973640": {
+    "doc": "14154342",
+    "nombre": "Guzman Adriana",
+    "grado_2027": "SEGUNDO",
+    "salon": "PRIMERO",
+    "acudiente": "Acudiente Registrado",
+    "doc_acudiente": "",
+    "celular": "",
+    "estado_pago": "PENDIENTE"
+  },
+  "5bb28bd6bd9f9b3c7c137d1b52d0774f4e8b494ee284348a9dc425ccfdca89d5": {
+    "doc": "211525454",
+    "nombre": "Limas Araujo Sandra Carolina",
+    "grado_2027": "SEGUNDO",
+    "salon": "PRIMERO",
+    "acudiente": "Acudiente Registrado",
+    "doc_acudiente": "",
+    "celular": "",
+    "estado_pago": "PENDIENTE"
+  },
+  "e428dcfc1a4025852e6eec7bc99495cc943539c15890ec71cad43bc6a9a32790": {
+    "doc": "234568741",
+    "nombre": "Pérez González Janeth Patricia",
+    "grado_2027": "SEGUNDO",
+    "salon": "PRIMERO",
+    "acudiente": "Acudiente Registrado",
+    "doc_acudiente": "",
+    "celular": "",
+    "estado_pago": "PENDIENTE"
+  },
+  "faf85f542397c864427b4bec01ff62098329d0fa87c69569da0ac72532048c3e": {
+    "doc": "15453456",
+    "nombre": "Pérez Solano Margarita",
+    "grado_2027": "SEGUNDO",
+    "salon": "PRIMERO",
+    "acudiente": "Acudiente Registrado",
+    "doc_acudiente": "",
+    "celular": "",
+    "estado_pago": "PENDIENTE"
+  },
+  "c7e9988d0ac79f466bf33b7bc5a8e31ebad2fe1f6e17c78919f5717acce44230": {
+    "doc": "998877",
+    "nombre": "Rinc&oacute;n S&aacute;nchez Daniel Esteban",
+    "grado_2027": "SEGUNDO",
+    "salon": "PRIMERO",
+    "acudiente": "Acudiente Registrado",
+    "doc_acudiente": "",
+    "celular": "",
+    "estado_pago": "PENDIENTE"
+  },
+  "dff581670f0bca9d5cab796e0428d88f124271323ec0dfaf297bab39a61913e1": {
+    "doc": "960214254684",
+    "nombre": "Silva Mora José Dario",
+    "grado_2027": "SEGUNDO",
+    "salon": "PRIMERO",
+    "acudiente": "Acudiente Registrado",
+    "doc_acudiente": "",
+    "celular": "",
+    "estado_pago": "PENDIENTE"
+  },
+  "4c54a35ae4c0a4330efec23c3b188cb3c35ad05f64fd93a82ee8c8a221763db4": {
+    "doc": "2123113212",
+    "nombre": "Tamayo Cer&oacute;n Fabiola",
+    "grado_2027": "SEGUNDO",
+    "salon": "PRIMERO",
+    "acudiente": "Acudiente Registrado",
+    "doc_acudiente": "",
+    "celular": "",
+    "estado_pago": "PENDIENTE"
+  },
+  "0142a5ab97ddf314085097d5992fb61f7fbb9242ba7b9f6f200d7d2e8d3ca044": {
+    "doc": "2135453",
+    "nombre": "Torres Valbuena Pedro Dario",
+    "grado_2027": "SEGUNDO",
+    "salon": "PRIMERO",
+    "acudiente": "Acudiente Registrado",
+    "doc_acudiente": "",
+    "celular": "",
+    "estado_pago": "PENDIENTE"
+  },
+  "178bc44ca917111c37803741414955e83f3efc5212d96b4be55cf521f704b49e": {
+    "doc": "3153454",
+    "nombre": "Zabala Becerra Ninza Sof&iacute;a",
+    "grado_2027": "SEGUNDO",
+    "salon": "PRIMERO",
+    "acudiente": "Acudiente Registrado",
+    "doc_acudiente": "",
+    "celular": "",
+    "estado_pago": "PENDIENTE"
   }
 }
